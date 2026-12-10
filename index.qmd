@@ -43,7 +43,6 @@ ul {
 ```
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-:::::::: {style="max-width: 900px; margin: 0 auto;"}
 ```{=html}
 <style>
     a {
@@ -130,5 +129,11 @@ I use quantitative and computational approaches to answer these questions, inclu
 <div class="mini-research-animation animation-mobile">
   <canvas id="mini-trust-mobile"></canvas>
 </div>
+
+::::
+
+:::::::
+
+::::::::
 
 <script src="mini-trust.js"></script>
