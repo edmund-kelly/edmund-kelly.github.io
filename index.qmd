@@ -69,8 +69,8 @@ ul {
 
 <br> 
 
-::::::: grid
-:::: {.g-col-12 .g-col-sm-4}
+::::::: {.homepage-grid}
+:::: {.homepage-left}
 
 ```{=html}
 <div class="grid" style="--bs-columns: 5; row-gap: 0;">
@@ -95,8 +95,7 @@ Postdoctoral Fellow<br> Department of Methodology<br> London School of Economics
 
 ::::
 
-:::: {.g-col-12 .g-col-sm-7 .homepage-right}
-::: {.g-col-12 .g-col-sm-7 .justified style="text-align: justify;" .homepage-right}
+:::: {.homepage-right .justified}
 Thank you for visiting!
 
 I am a quantitative social scientist based in the <a href="https://www.lse.ac.uk/people/edmund-kelly">Department of Methodology</a> at the London School of Economics. I work on comparative political behaviour, public opinion, and political sociology, with a particular interest in political and social trust. I defended my DPhil in Politics at the University of Oxford in November 2026. 
