@@ -840,3 +840,24 @@ body .homepage-right {
     row-gap: 20px;
   }
 }
+
+/* Homepage two-column layout */
+
+.homepage-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  column-gap: 28px;
+  align-items: start;
+}
+
+.homepage-grid > .homepage-left,
+.homepage-grid > .homepage-right {
+  min-width: 0;
+}
+
+@media (max-width: 575.98px) {
+  .homepage-grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 20px;
+  }
+}
