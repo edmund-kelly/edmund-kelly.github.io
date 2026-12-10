@@ -685,7 +685,7 @@ header#quarto-header .navbar .container {
 }
 
 
-/
+
 /* ==========================================
    HOMEPAGE HEADING
    ========================================== */
@@ -814,4 +814,29 @@ body .homepage-right {
     margin: 25px auto 15px;
   }
 
+}
+
+/* ==========================================
+   HOMEPAGE TWO-COLUMN LAYOUT
+   ========================================== */
+
+.homepage-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  column-gap: 28px;
+  align-items: start;
+}
+
+.homepage-grid > .homepage-left,
+.homepage-grid > .homepage-right {
+  min-width: 0;
+}
+
+/* Mobile: stack columns vertically */
+
+@media (max-width: 575.98px) {
+  .homepage-grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 20px;
+  }
 }
