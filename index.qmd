@@ -130,10 +130,4 @@ I use quantitative and computational approaches to answer these questions, inclu
   <canvas id="mini-trust-mobile"></canvas>
 </div>
 
-::::
-
-:::::::
-
-::::::::
-
 <script src="mini-trust.js"></script>
