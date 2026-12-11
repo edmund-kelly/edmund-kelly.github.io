@@ -61,15 +61,15 @@ ul {
 
 :::::::: {style="max-width: 900px; margin: 0 auto;"}
 
+::::::: {.homepage-grid}
+:::: {.homepage-left}
+
 <div class="homepage-heading">
   <div class="homepage-heading-title">Edmund Kelly</div>
   <div class="homepage-heading-line"></div>
 </div>
 
-<br> 
-
-::::::: {.homepage-grid}
-:::: {.homepage-left}
+<br>
 
 ```{=html}
 <div class="grid" style="--bs-columns: 5; row-gap: 0;">
@@ -95,33 +95,29 @@ Postdoctoral Fellow<br> Department of Methodology<br> London School of Economics
 ::::
 
 :::: {.homepage-right .justified}
-Thank you for visiting!
+Welcome! I am a quantitative social scientist working on political attitudes and behaviour.
 
-I am a quantitative social scientist based in the <a href="https://www.lse.ac.uk/people/edmund-kelly">Department of Methodology</a> at the London School of Economics. I work on comparative political behaviour, public opinion, and political sociology, with a particular interest in political and social trust. I defended my DPhil in Politics at the University of Oxford in November 2026. 
+I study how people develop trust, and distrust, in democratic political institutions and in one another, how these attitudes change over time, and their consequences for democracy.
 
-My research is organised around two broad sets of questions:
+Political trust is often understood as an evaluation of government performance. I argue that it is better understood as a disposition shaped by individual characteristics and formative experiences. Much of my work tests how this account affects [attitude formation]{.underline} and [political behaviour]{.underline}. I find that the association between educational attainment and trust reflects their shared origins (<a class="cv-download" href="papers/EducTrust.pdf" target="_blank">*AJPS*, accepted</a>), as does that between trust and political participation (<a href="https://www.journals.uchicago.edu/doi/10.1086/736338">*JoP*, 2026</a>). I also examine why trust is resistant to change following scandals (<a class="cv-download" href="papers/PersonalityTrust.pdf" target="_blank">*BJPolS*, 2024</a>), and how enduring differences in trust are related to our personality traits (<a class="cv-download" href="https://www.cambridge.org/core/journals/british-journal-of-political-science/article/misconduct-by-voters-own-representatives-does-not-affect-voters-generalized-political-trust/DE5F4F1F042DF959F6E212E22F9874BE" target="_blank">*BJPolS*, accepted</a>).
 
-<ul>
+Some of my <a class="cv-download" href="projects.html" target="_blank">ongoing work</a> considers the how trust affects [democratic legitimacy]{.underline} (<a class="cv-download" href="papers/DemocracyTrust.pdf" target="_blank">R&R, *JoP*</a>), and, in a book project, the [measurement]{.underline} of social trust across societies and over time (<a class="cv-download" href="projects.html#global-trends-in-social-trust" target="_blank">Under Contract, *Cambridge University Press*</a>: Elements in Comparative Political Behaviour Series). 
 
-<li> [Attitude formation:]{.underline} How do early-life characteristics and experiences shape political attitudes, and how can experiences with state institutions change them? 
+I use quantitative and computational approaches, with particular interests in twin and family designs, longitudinal panel methods, and Bayesian item response models. I also contribute to large collaborative projects on reproducibility and robustness (<a class="cv-download" href="https://www.nature.com/articles/s41586-026-10251-x" target="_blank">*Nature*, 2026</a>; <a class="cv-download" href="https://www.pnas.org/doi/full/10.1073/pnas.2524747123" target="_blank">*PNAS*, 2026</a>).
 
-<li> [Opinion dynamics \& consequences:]{.underline} How can we measure latent public attitudes comparably across populations and over time? How and why do these attitudes change, and what are the political and social consequences of these changes? 
-
-</ul>
-
-I use quantitative and computational approaches to answer these questions, including twin studies, longitudinal panel methods, and Bayesian latent variable models. I also contribute to large-scale research projects examining the reproducibility of social science research and the role of artificial intelligence in reproducibility assessments.
+I am a Postdoctoral Fellow in the <a href="https://www.lse.ac.uk/people/edmund-kelly">Department of Methodology</a> at the LSE. I defended my DPhil in Politics at the University of Oxford in November 2026. During my doctoral studies, I was also a visiting researcher in the Department of Government at Uppsala University. 
 
 </p>
 
-<h4>Recent publications</h4>
+<h4>Selected publications</h4>
 
 <ul>
 
-<li>[Edmund Kelly]{.underline} & Qinya Feng. <a class="cv-download" href="EducTrust.pdf" target="_blank"> Educational attainment and political trust</a>. *American Journal of Political Science* (forthcoming).</li>
+<li><a class="cv-download" href="EducTrust.pdf" target="_blank">Educational attainment and political trust</a> (*Job market paper*). \
+*American Journal of Political Science* (accepted), with Qinya Feng.</li>
 
-<li>[Edmund Kelly]{.underline}. <a class="cv-download" href="PersonalityTrust.pdf" target="_blank"> Personality traits and political trust</a>. *British Journal of Political Science* (forthcoming).</li>
-
-<li>[Edmund Kelly]{.underline}, James Tilley & Sven Oskarsson. <a href="https://www.journals.uchicago.edu/doi/10.1086/736338"> Revisiting the link between political trust and political participation</a>. *Journal of Politics* 88(3), 1048-1065 (2026).</li>
+<li><a href="https://www.journals.uchicago.edu/doi/10.1086/736338">Revisiting the link between political trust and political participation</a>. \
+*Journal of Politics*, 88(3), 1048–1065 (2026), with James Tilley \& Sven Oskarsson.</li>
 
 </ul>
 

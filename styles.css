@@ -740,6 +740,7 @@ body.homepage .navbar-brand {
 .homepage-right {
   position: relative;
   top: -15px;
+  padding-top: 30px;
 }
 
 /* Homepage: move right-hand text upwards */

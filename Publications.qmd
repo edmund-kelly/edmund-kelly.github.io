@@ -11,7 +11,7 @@ format:
 
 ::: {style="max-width: 850px; margin: 35px auto; padding: 0 20px;"}
 
-## Attitude formation
+## Political attitudes and behaviour
 
 ::: {.publication-entry}
 ::: {.publication-layout}
@@ -22,7 +22,7 @@ format:
 
 With Qinya Feng
 
-*American Journal of Political Science*, forthcoming.
+*American Journal of Political Science*, accepted.
 
 ::: {.publication-toggles}
 <a class="toggle-link collapsed" data-bs-toggle="collapse" href="#summary1" role="button" aria-expanded="false" aria-controls="summary1">Summary <span class="toggle-arrow" aria-hidden="true"></span></a>
@@ -61,7 +61,7 @@ Education is crucial for many political attitudes and behaviors, but its relatio
 
 ### [Personality traits and political trust](papers/PersonalityTrust.pdf)
 
-*British Journal of Political Science*, forthcoming.
+*British Journal of Political Science*, accepted.
 
 ::: {.publication-toggles}
 <a class="toggle-link collapsed" data-bs-toggle="collapse" href="#summary2" role="button" aria-expanded="false" aria-controls="summary2">Summary <span class="toggle-arrow" aria-hidden="true"></span></a>
