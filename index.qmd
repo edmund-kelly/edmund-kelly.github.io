@@ -115,7 +115,7 @@ I am a Postdoctoral Fellow in the <a href="https://www.lse.ac.uk/people/edmund-k
 
 <ul>
 
-<li><a class="cv-download" href="EducTrust.pdf" target="_blank">Educational attainment and political trust</a> (*Job market paper*). \
+<li><a class="cv-download" href="papers/EducTrust.pdf" target="_blank">Educational attainment and political trust</a> **(Job market paper)**. \
 *American Journal of Political Science* (accepted), with Qinya Feng.</li>
 
 <li><a href="https://www.journals.uchicago.edu/doi/10.1086/736338">Revisiting the link between political trust and political participation</a>. \
