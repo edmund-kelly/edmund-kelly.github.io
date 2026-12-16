@@ -117,8 +117,8 @@ I am a Postdoctoral Fellow in the <a href="https://www.lse.ac.uk/people/edmund-k
 <li><a href="https://www.journals.uchicago.edu/doi/10.1086/736338">Revisiting the link between political trust and political participation</a>. \
 *Journal of Politics*, 88(3), 1048–1065 (2026), with James Tilley \& Sven Oskarsson.</li>
 
-<li><a href="papers/PersonalityTrust.pdf">Personality traits and political trust</a>. \
-*British Journal of Political Science* (accepted).</li>
+<li><a href="https://www.nature.com/articles/s41586-026-10251-x">Reproducibility and robustness of economics and political science research</a>. \
+*Nature*, 652(8108), 151-156 (2026), with Abel Brodeur, Derek Mikola, Nikolai Cook, et al.</li>
 </ul>
 
 <!-- Mobile animation: after recent publications -->
