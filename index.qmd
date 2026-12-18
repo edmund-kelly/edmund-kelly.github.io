@@ -112,14 +112,14 @@ I am broadly interested in attitude formation, the social bases of democracy, tw
 Accepted, *American Journal of Political Science*</li>
 <div style="height: 10px;"></div>
 
+<li><a href="papers/DemocracyTrust.pdf">Political distrust and preferences for regime type</a> \
+R&R, *Journal of Politics* </li>
+</ul>
+
 <li> <a href="https://www.journals.uchicago.edu/doi/10.1086/736338">Revisiting the link between political trust and political participation</a> \
 (first author, with James Tilley \& Sven Oskarsson) \
 *Journal of Politics*, 88(3), 1048–1065 (2026)</li>
 <div style="height: 10px;"></div>
-
-<li><a href="papers/DemocracyTrust.pdf">Political distrust and preferences for regime type</a> \
-R&R, *Journal of Politics* </li>
-</ul>
 
 <!-- Mobile animation: after recent publications -->
 <div class="mini-research-animation animation-mobile">
