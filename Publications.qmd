@@ -22,7 +22,7 @@ format:
 
 (first author, with Qinya Feng)
 
-*American Journal of Political Science*, accepted.
+Accepted, *American Journal of Political Science*
 
 ::: {.publication-toggles}
 <a class="toggle-link collapsed" data-bs-toggle="collapse" href="#summary1" role="button" aria-expanded="false" aria-controls="summary1">Summary <span class="toggle-arrow" aria-hidden="true"></span></a>
@@ -61,7 +61,7 @@ Education is crucial for many political attitudes and behaviors, but its relatio
 
 ### [Personality traits and political trust](papers/PersonalityTrust.pdf)
 
-*British Journal of Political Science*, accepted.
+Accepted, *British Journal of Political Science*
 
 ::: {.publication-toggles}
 <a class="toggle-link collapsed" data-bs-toggle="collapse" href="#summary2" role="button" aria-expanded="false" aria-controls="summary2">Summary <span class="toggle-arrow" aria-hidden="true"></span></a>
@@ -102,7 +102,7 @@ Many political attitudes tend to be stable in adulthood, and one explanation for
 
 (first author, with James Tilley and Sven Oskarsson)
 
-*Journal of Politics*, 88(3), 1048–1065 (2026).
+*Journal of Politics*, 88(3), 1048–1065 (2026)
 
 ::: {.publication-toggles}
 <a class="toggle-link collapsed" data-bs-toggle="collapse" href="#summary3" role="button" aria-expanded="false" aria-controls="summary3">Summary <span class="toggle-arrow" aria-hidden="true"></span></a>
@@ -144,7 +144,7 @@ Political trust is typically seen as a cause of political participation, and thu
 
 (first author, with James Tilley)
 
-*British Journal of Political Science*, 54(4), 1496–1505 (2024).
+*British Journal of Political Science*, 54(4), 1496–1505 (2024)
 
 ::: {.publication-toggles}
 <a class="toggle-link collapsed" data-bs-toggle="collapse" href="#summary4" role="button" aria-expanded="false" aria-controls="summary4">Summary <span class="toggle-arrow" aria-hidden="true"></span></a>
@@ -188,7 +188,7 @@ One reason given for declining levels of trust in politicians and institutions i
 
 (large-scale collaboration, with Abel Brodeur, David Valenta, Alexandru Marcoci, et al.)
 
-*Proceedings of the National Academy of Sciences*, 123(22), e2524747123 (2026).
+*Proceedings of the National Academy of Sciences*, 123(22), e2524747123 (2026)
 
 ::: {.publication-toggles}
 <a class="toggle-link collapsed" data-bs-toggle="collapse" href="#summary5" role="button" aria-expanded="false" aria-controls="summary5">Summary <span class="toggle-arrow" aria-hidden="true"></span></a>
@@ -230,7 +230,7 @@ Large Language Models (LLMs) such as ChatGPT are transforming how scientists con
 
 (large-scale collaboration, with Abel Brodeur, Derek Mikola, Nikolai Cook, et al.)
 
-*Nature*, 652(8108), 151–156 (2026).
+*Nature*, 652(8108), 151–156 (2026)
 
 ::: {.publication-toggles}
 <a class="toggle-link collapsed" data-bs-toggle="collapse" href="#summary6" role="button" aria-expanded="false" aria-controls="summary6">Summary <span class="toggle-arrow" aria-hidden="true"></span></a>
