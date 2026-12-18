@@ -22,7 +22,7 @@ format:
 
 (with Marta Kołczyńska and Viktor Valgarðsson)
 
-*Under contract with Cambridge University Press, Elements in Comparative Political Behaviour series*
+Under contract, *Cambridge University Press, Elements in Comparative Political Behaviour series*
 
 ::: {.publication-toggles}
 <a class="toggle-link collapsed" data-bs-toggle="collapse" href="#summary-socialtrust" role="button" aria-expanded="false" aria-controls="summary-socialtrust">Summary<span class="toggle-arrow" aria-hidden="true"></span></a>
@@ -68,7 +68,7 @@ trust.
 
 ### Political distrust and preferences for regime type
 
-*Revised and resubmitted, Journal of Politics*
+Revise and resubmit, *Journal of Politics*
 
 ::: {.publication-toggles}
 <a class="toggle-link collapsed" data-bs-toggle="collapse" href="#summary-democracy" role="button" aria-expanded="false" aria-controls="summary-democracy">Summary<span class="toggle-arrow" aria-hidden="true"></span></a>
