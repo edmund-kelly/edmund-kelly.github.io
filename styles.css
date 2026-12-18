@@ -35,6 +35,7 @@ li {
   line-height: 1.6;
 }
 
+
 /* Headings */
 
 h1,
@@ -138,6 +139,10 @@ a:hover {
 
 .justified {
   text-align: justify;
+}
+
+.paper-title {
+  font-weight: 500;
 }
 
 
@@ -643,7 +648,7 @@ a:not(.toggle-link) {
   max-width: 100%;
   height: 155px;
 
-  margin: 35px 0 0;
+  margin: 15px 0 0;
   padding: 0;
 
   background: transparent;
