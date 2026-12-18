@@ -20,7 +20,7 @@ format:
 
 ### Global trends in social trust
 
-With Marta Kołczyńska and Viktor Valgarðsson
+(with Marta Kołczyńska and Viktor Valgarðsson)
 
 *Under contract with Cambridge University Press, Elements in Comparative Political Behaviour series*
 
@@ -163,7 +163,7 @@ polarisation is likely to cause political distrust.
 
 ### Democratic education and political trust: Evidence from Sweden
 
-With Qinya Feng
+(with Qinya Feng)
 
 *Working paper*
 
@@ -200,7 +200,7 @@ How do we restore trust in democratic politics? It is often argued that educatio
 
 ### Inherited traits, formative environments, and political trust
 
-With Oskar Pettersson
+(with Oskar Pettersson)
 
 *Work in progress*
 
@@ -275,7 +275,7 @@ It has been argued that experiencing ill health, whether physical or psychologic
 
 ### Can artificial intelligence solve strategic decision problems?
 
-With Peter Eso, Eszter Kabos and James Tilley
+(with Peter Eso, Eszter Kabos and James Tilley)
 
 *Revise and resubmit, PLoS One*
 
@@ -322,7 +322,7 @@ to solve undergraduate-level strategic decision problems.
 
 ### Mass reproducibility in psychological science
 
-With Abel Brodeur, Ghina Abdul Baki, Luna Fazio, et al.
+(with Abel Brodeur, Ghina Abdul Baki, Luna Fazio, et al.)
 
 *Under review*
 
@@ -374,7 +374,7 @@ the value of structured mass reproducibility initiatives.
 
 ### Generative AI boosts productivity across the expertise ladder
 
-With Juan Aparicio, David Valenta, Derek Mikola, et al.
+(with Juan Aparicio, David Valenta, Derek Mikola, et al.)
 
 *Under review*
 
