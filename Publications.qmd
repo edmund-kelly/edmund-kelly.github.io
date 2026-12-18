@@ -18,7 +18,7 @@ format:
 
 ::: {.publication-text}
 
-### [Educational attainment and political trust](papers/EducTrust.pdf)
+### Educational attainment and political trust
 
 (first author, with Qinya Feng)
 
@@ -59,7 +59,7 @@ Education is crucial for many political attitudes and behaviors, but its relatio
 
 ::: {.publication-text}
 
-### [Personality traits and political trust](papers/PersonalityTrust.pdf)
+### Personality traits and political trust
 
 Accepted, *British Journal of Political Science*
 
@@ -98,7 +98,7 @@ Many political attitudes tend to be stable in adulthood, and one explanation for
 
 ::: {.publication-text}
 
-### [Revisiting the link between political trust and political participation](https://www.journals.uchicago.edu/doi/10.1086/736338)
+### Revisiting the link between political trust and political participation
 
 (first author, with James Tilley and Sven Oskarsson)
 
@@ -140,7 +140,7 @@ Political trust is typically seen as a cause of political participation, and thu
 
 ::: {.publication-text}
 
-### [Misconduct by voters' own representatives does not affect voters' generalized political trust](https://www.cambridge.org/core/journals/british-journal-of-political-science/article/misconduct-by-voters-own-representatives-does-not-affect-voters-generalized-political-trust/DE5F4F1F042DF959F6E212E22F9874BE)
+### Misconduct by voters' own representatives does not affect voters' generalized political trust
 
 (first author, with James Tilley)
 
@@ -184,7 +184,7 @@ One reason given for declining levels of trust in politicians and institutions i
 
 ::: {.publication-text}
 
-### [Comparing human-only, AI-assisted, and AI-led teams on assessing research reproducibility in quantitative social science](https://www.pnas.org/doi/full/10.1073/pnas.2524747123)
+### Comparing human-only, AI-assisted, and AI-led teams on assessing research reproducibility in quantitative social science
 
 (large-scale collaboration, with Abel Brodeur, David Valenta, Alexandru Marcoci, et al.)
 
@@ -226,7 +226,7 @@ Large Language Models (LLMs) such as ChatGPT are transforming how scientists con
 
 ::: {.publication-text}
 
-### [Reproducibility and robustness of economics and political science research](https://www.nature.com/articles/s41586-026-10251-x)
+### Reproducibility and robustness of economics and political science research
 
 (large-scale collaboration, with Abel Brodeur, Derek Mikola, Nikolai Cook, et al.)
 
