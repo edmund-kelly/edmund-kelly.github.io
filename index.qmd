@@ -104,9 +104,9 @@ Postdoctoral Fellow<br> Department of Methodology<br> London School of Economics
 ::::::: {.homepage-right .justified}
 Welcome! I am a quantitative social scientist researching trust in politics and society, focusing on the origins and stability of these attitudes, and their consequences for democracy.
 
-A central theme of my <a class="cv-download" href="Publications.html" target="_blank">research</a> is to argue that political trust should be understood as an enduring disposition shaped by formative experiences and individual characteristics. My work examines the implications of this perspective for the <a class="cv-download" href="papers/PersonalityTrust.pdf" target="_blank">origins</a> of political trust, its <a class="cv-download" href="https://www.cambridge.org/core/journals/british-journal-of-political-science/article/misconduct-by-voters-own-representatives-does-not-affect-voters-generalized-political-trust/DE5F4F1F042DF959F6E212E22F9874BE" target="_blank">stability</a> over time, and for explaining its relationships with <a class="cv-download" href="papers/EducTrust.pdf" target="_blank">educational attainment</a> and <a href="https://www.journals.uchicago.edu/doi/10.1086/736338">political behaviour</a>.
+A central theme of my research is to argue that political trust should be understood as an enduring disposition shaped by formative experiences and individual characteristics. My work examines the implications of this perspective for the origins of political trust, its stability over time, and for explaining its relationships with educational attainment and political behaviour.
 
-Some of my <a class="cv-download" href="Projects.html" target="_blank">ongoing work</a> studies how political trust is related to <a class="cv-download" href="papers/DemocracyTrust.pdf" target="_blank">democratic legitimacy</a> and <a class="cv-download" href="papers/PolarisationTrust.pdf" target="_blank">polarisation</a>. I am also working on a <a class="cv-download" href="Projects.html#global-trends-in-social-trust" target="_blank">book project</a>, under contract with *Cambridge University Press*, developing new measures of social trust and testing its consequences for democracy.
+Some of my ongoing work studies how political trust is related to democratic legitimacy and polarisation. I am also working on a book project, under contract with *Cambridge University Press*, developing new measures of social trust and testing its consequences for democracy.
 
 I am broadly interested in attitude formation, the social bases of democracy, twin and family designs, and longitudinal panel methods. My research has appeared in the *American Journal of Political Science*, the *Journal of Politics*, and the *British Journal of Political Science*.
 
@@ -119,22 +119,22 @@ I am broadly interested in attitude formation, the social bases of democracy, tw
 ::: {style="height: 5px;"}
 :::
 
-<li>Educational attainment and political trust\
+<li><a class="cv-download" href="papers/EducTrust.pdf" target="_blank">Educational attainment and political trust</a>\
 (first author, with Qinya Feng)\
-Accepted, *American Journal of Political Science* \[<a class="cv-download" href="papers/EducTrust.pdf" target="_blank">PDF</a>\]</li>
+Accepted, *American Journal of Political Science* \ </li>
 
 ::: {style="height: 10px;"}
 :::
 
-<li>Political distrust and preferences for regime type\
-Conditionally accepted, *Journal of Politics* \[<a class="cv-download" href="papers/DemocracyTrust.pdf">PDF</a>\]</li>
+<li><a class="cv-download" href="papers/DemocracyTrust.pdf">Political distrust and preferences for regime type</a>\
+Conditionally accepted, *Journal of Politics* \ </li>
 
 ::: {style="height: 10px;"}
 :::
 
-<li>Revisiting the link between political trust and political participation\
+<li><a href="https://www.journals.uchicago.edu/doi/10.1086/736338">Revisiting the link between political trust and political participation</a>\
 (first author, with James Tilley & Sven Oskarsson)\
-*Journal of Politics*, 88(3), 1048–1065 (2026) \[<a href="papers/TrustParticipation.pdf">PDF</a>\] \[<a href="https://www.journals.uchicago.edu/doi/10.1086/736338">DOI</a>\]</li>
+*Journal of Politics*, 88(3), 1048–1065 (2026) \ </li>
 
 </ul>
 
