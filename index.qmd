@@ -85,7 +85,7 @@ Edmund Kelly
 </div>
 ```
 
-:::: {style="line-height: 1.5;"}
+:::: {.homepage-contact}
 Postdoctoral Fellow<br> Department of Methodology<br> London School of Economics<br> e.b.kelly1\[at\]lse.ac.uk
 
 ::: {style="height: 7px;"}
