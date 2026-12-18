@@ -59,15 +59,17 @@ ul {
   </style>
 ```
 
-:::::::: {style="max-width: 900px; margin: 0 auto;"}
+:::::::::::::::: {style="max-width: 900px; margin: 0 auto;"}
+::::::::::::::: homepage-grid
+::::::::: homepage-left
+::::: homepage-heading
+::: homepage-heading-title
+Edmund Kelly
+:::
 
-::::::: {.homepage-grid}
-:::: {.homepage-left}
-
-<div class="homepage-heading">
-  <div class="homepage-heading-title">Edmund Kelly</div>
-  <div class="homepage-heading-line"></div>
-</div>
+::: homepage-heading-line
+:::
+:::::
 
 ```{=html}
 <div class="grid" style="--bs-columns: 5; row-gap: 0;">
@@ -83,47 +85,70 @@ ul {
 </div>
 ```
 
-::: {style="line-height: 1.5;"}
-Postdoctoral Fellow<br> Department of Methodology<br> London School of Economics<br> e.b.kelly1\[at\]lse.ac.uk <div style="height: 7px;"></div> <a href="https://scholar.google.com/citations?user=oi6BV7sAAAAJ&hl=en" target="_blank"> <i class="fab fa-google-scholar" style="font-size: 20px;"></i> </a>  <a href="https://orcid.org/0009-0008-3398-8111" target="_blank" aria-label="ORCID"><i class="fab fa-orcid" style="font-size: 20px;"></i></a>&nbsp; <a href="https://bsky.app/profile/edmundkelly.bsky.social" target="_blank"> <i class="fab fa-bluesky" style="font-size: 20px;"></i> </a>   <!-- space between icons --> <a href="mailto:e.b.kelly1@lse.ac.uk" target="_blank"> <i class="fa fa-envelope" style="font-size: 20px;"></i> </a>   <a class="cv-download" href="Kelly_CV.pdf" download="Kelly_CV" target="_blank" style="vertical-align: top;"> CV </a>
-:::
-<div class="mini-research-animation animation-desktop">
-  <canvas id="mini-trust-desktop"></canvas>
-</div>
+:::: {style="line-height: 1.5;"}
+Postdoctoral Fellow<br> Department of Methodology<br> London School of Economics<br> e.b.kelly1\[at\]lse.ac.uk
 
+::: {style="height: 7px;"}
+:::
+
+<a href="https://scholar.google.com/citations?user=oi6BV7sAAAAJ&hl=en" target="_blank"> <i class="fab fa-google-scholar" style="font-size: 20px;"></i> </a>  <a href="https://orcid.org/0009-0008-3398-8111" target="_blank" aria-label="ORCID"><i class="fab fa-orcid" style="font-size: 20px;"></i></a>  <a href="https://bsky.app/profile/edmundkelly.bsky.social" target="_blank"> <i class="fab fa-bluesky" style="font-size: 20px;"></i> </a>   <!-- space between icons --> <a href="mailto:e.b.kelly1@lse.ac.uk" target="_blank"> <i class="fa fa-envelope" style="font-size: 20px;"></i> </a>   <a class="cv-download" href="Kelly_CV.pdf" download="Kelly_CV" target="_blank" style="vertical-align: top;"> CV </a>
 ::::
 
-:::: {.homepage-right .justified}
-Welcome!  I am a quantitative political sociologist studying trust in politics and society, focusing on the origins and stability of these attitudes, and their consequences for democracy. 
+::: {.mini-research-animation .animation-desktop}
+<canvas id="mini-trust-desktop">
 
-A central theme of my <a class="cv-download" href="Publications.html" target="_blank">research</a> is to argue that political trust should be understood as an enduring disposition shaped by formative experiences and individual characteristics. My work examines the implications of this perspective for the <a class="cv-download" href="papers/PersonalityTrust.pdf" target="_blank">origins</a> of political trust, its <a class="cv-download" href="https://www.cambridge.org/core/journals/british-journal-of-political-science/article/misconduct-by-voters-own-representatives-does-not-affect-voters-generalized-political-trust/DE5F4F1F042DF959F6E212E22F9874BE" target="_blank">stability</a> over time, and for explaining its relationships with <a class="cv-download" href="papers/EducTrust.pdf" target="_blank">educational attainment</a> and <a href="https://www.journals.uchicago.edu/doi/10.1086/736338">political behaviour</a>. 
+</canvas>
+:::
+:::::::::
 
-Some of my <a class="cv-download" href="Projects.html" target="_blank">ongoing work</a> studies how political trust is related to <a class="cv-download" href="papers/DemocracyTrust.pdf" target="_blank">democratic legitimacy</a> and <a class="cv-download" href="papers/PolarisationTrust.pdf" target="_blank">polarisation</a>. I am also working on a <a class="cv-download" href="Projects.html#global-trends-in-social-trust" target="_blank">book project</a>, under contract with *Cambridge University Press*, developing new measures of social trust and testing its consequences for democracy. 
+::::::: {.homepage-right .justified}
+Welcome! I am a quantitative political sociologist studying trust in politics and society, focusing on the origins and stability of these attitudes, and their consequences for democracy.
 
-I am broadly interested in attitude formation, the social bases of democracy, twin and family designs, and longitudinal panel methods. My research appears in the *American Journal of Political Science*, the *Journal of Politics*, and the *British Journal of Political Science*. 
+A central theme of my <a class="cv-download" href="Publications.html" target="_blank">research</a> is to argue that political trust should be understood as an enduring disposition shaped by formative experiences and individual characteristics. My work examines the implications of this perspective for the <a class="cv-download" href="papers/PersonalityTrust.pdf" target="_blank">origins</a> of political trust, its <a class="cv-download" href="https://www.cambridge.org/core/journals/british-journal-of-political-science/article/misconduct-by-voters-own-representatives-does-not-affect-voters-generalized-political-trust/DE5F4F1F042DF959F6E212E22F9874BE" target="_blank">stability</a> over time, and for explaining its relationships with <a class="cv-download" href="papers/EducTrust.pdf" target="_blank">educational attainment</a> and <a href="https://www.journals.uchicago.edu/doi/10.1086/736338">political behaviour</a>.
+
+Some of my <a class="cv-download" href="Projects.html" target="_blank">ongoing work</a> studies how political trust is related to <a class="cv-download" href="papers/DemocracyTrust.pdf" target="_blank">democratic legitimacy</a> and <a class="cv-download" href="papers/PolarisationTrust.pdf" target="_blank">polarisation</a>. I am also working on a <a class="cv-download" href="Projects.html#global-trends-in-social-trust" target="_blank">book project</a>, under contract with *Cambridge University Press*, developing new measures of social trust and testing its consequences for democracy.
+
+I am broadly interested in attitude formation, the social bases of democracy, twin and family designs, and longitudinal panel methods. My research has appeared in the *American Journal of Political Science*, the *Journal of Politics*, and the *British Journal of Political Science*.
 
 </p>
 
-<h4>Selected research </h4>
+<h4>Selected research</h4>
+
 <ul>
-<div style="height: 5px;"></div>
 
-<li>Educational attainment and political trust \
-(first author, with Qinya Feng) \
-Accepted, *American Journal of Political Science* [<a class="cv-download" href="papers/EducTrust.pdf" target="_blank">PDF</a>]</li>
-<div style="height: 10px;"></div>
+::: {style="height: 5px;"}
+:::
 
-<li>Political distrust and preferences for regime type \
-Conditionally accepted, *Journal of Politics* [<a class="cv-download" href="papers/DemocracyTrust.pdf">PDF</a>]</li>
-<div style="height: 10px;"></div>
+<li>Educational attainment and political trust\
+(first author, with Qinya Feng)\
+Accepted, *American Journal of Political Science* \[<a class="cv-download" href="papers/EducTrust.pdf" target="_blank">PDF</a>\]</li>
 
-<li> Revisiting the link between political trust and political participation \
-(first author, with James Tilley \& Sven Oskarsson) \
-*Journal of Politics*, 88(3), 1048–1065 (2026) [<a href="papers/TrustParticipation.pdf">PDF</a>] [<a href="https://www.journals.uchicago.edu/doi/10.1086/736338">DOI</a>]</li>
+::: {style="height: 10px;"}
+:::
+
+<li>Political distrust and preferences for regime type\
+Conditionally accepted, *Journal of Politics* \[<a class="cv-download" href="papers/DemocracyTrust.pdf">PDF</a>\]</li>
+
+::: {style="height: 10px;"}
+:::
+
+<li>Revisiting the link between political trust and political participation\
+(first author, with James Tilley & Sven Oskarsson)\
+*Journal of Politics*, 88(3), 1048–1065 (2026) \[<a href="papers/TrustParticipation.pdf">PDF</a>\] \[<a href="https://www.journals.uchicago.edu/doi/10.1086/736338">DOI</a>\]</li>
+
 </ul>
 
 <!-- Mobile animation: after recent publications -->
-<div class="mini-research-animation animation-mobile">
-  <canvas id="mini-trust-mobile"></canvas>
-</div>
 
+::: {.mini-research-animation .animation-mobile}
+<canvas id="mini-trust-mobile">
+
+</canvas>
+:::
+
+```{=html}
 <script src="mini-trust.js"></script>
+```
+:::::::
+:::::::::::::::
+::::::::::::::::
