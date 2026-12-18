@@ -867,3 +867,19 @@ body .homepage-right {
     row-gap: 20px;
   }
 }
+
+.homepage-heading-title p {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  margin: 0;
+}
+
+.homepage-contact {
+  line-height: 1.5;
+}
+
+.homepage-contact p {
+  line-height: inherit;
+  margin: 0;
+}
