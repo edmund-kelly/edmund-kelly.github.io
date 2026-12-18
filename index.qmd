@@ -118,7 +118,7 @@ I am broadly interested in attitude formation, the social bases of democracy, tw
 <div style="height: 10px;"></div>
 
 <li><a href="papers/DemocracyTrust.pdf">Political distrust and preferences for regime type</a> \
-Revise \& resubmit, *Journal of Politics* </li>
+*Revised and resubmitted, Journal of Politics* </li>
 </ul>
 
 <!-- Mobile animation: after recent publications -->
