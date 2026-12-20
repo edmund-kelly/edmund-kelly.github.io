@@ -697,7 +697,7 @@ header#quarto-header .navbar .container {
 
 .homepage-heading {
   margin-top: 0;
-  margin-bottom: 20px;
+  margin-bottom: 15px;
   padding-top: 0;
   text-align: left;
 }
@@ -709,7 +709,7 @@ header#quarto-header .navbar .container {
   font-weight: 600;
   line-height: 1.2;
   color: #252525;
-  margin: 0 0 10px;
+  margin: 0 0 5px;
 }
 
 /* Green underline */
